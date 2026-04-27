@@ -1,0 +1,2 @@
+taskkill /F /PID 93140 2>$null; echo done// kapatıyormuş gibi yapıyor.
+Get-Process python -ErrorAction SilentlyContinue | Stop-Process -Force; echo "killed"
