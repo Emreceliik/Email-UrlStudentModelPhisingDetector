@@ -1,0 +1,41 @@
+{
+  "teacher_dir": "C:\\Users\\Emre \u00c7elik\\Desktop\\Teach-StudentModel\\TeacherModel\\BERT-Phishing-Email-Model",
+  "student_init": "google/mobilebert-uncased",
+  "params_teacher_M": 109.48,
+  "params_student_M": 24.58,
+  "compression_ratio": 4.45,
+  "training_args": {
+    "epochs": 1,
+    "batch_size": 8,
+    "eval_batch_size": 16,
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_length": 256,
+    "temperature": 2.0,
+    "alpha": 0.5,
+    "max_train_samples": 2000,
+    "max_eval_samples": 500,
+    "seed": 42,
+    "num_workers": 0,
+    "output_dir": "C:\\Users\\Emre \u00c7elik\\Desktop\\Teach-StudentModel\\StudentModel\\mobilebert-phishing",
+    "student_init": "google/mobilebert-uncased",
+    "teacher_dir": "C:\\Users\\Emre \u00c7elik\\Desktop\\Teach-StudentModel\\TeacherModel\\BERT-Phishing-Email-Model",
+    "device": null,
+    "log_every": 50
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 154556.8810009668,
+      "eval": {
+        "accuracy": 0.942,
+        "precision": 0.9378531073446328,
+        "recall": 0.9021739130434783,
+        "f1": 0.9196675900277008,
+        "teacher_agreement": 0.946,
+        "n": 500
+      }
+    }
+  ]
+}
